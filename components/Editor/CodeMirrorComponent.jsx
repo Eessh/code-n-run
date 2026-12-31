@@ -53,6 +53,7 @@ const CodeMirrorComponent = () => {
   return (
     CodeMirror && <div className="flex-1 CodeMirrorComponent">
       <CodeMirror
+        key={mode}
         value={code}
         onChange={(newCode) => setCode(newCode)}
         options={{

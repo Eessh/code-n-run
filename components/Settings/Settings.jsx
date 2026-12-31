@@ -38,6 +38,7 @@ const Settings = () => {
 
   const getSelectedLanguage = (index) => {
     const newMode = getEditorModeFromLanguage(getLanguageNames()[index]);
+    if (newMode === mode) return;
     setCode(getDefaultCodeFromEditorMode(newMode));
     setMode(newMode);
   }
